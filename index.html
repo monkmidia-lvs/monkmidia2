@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MONK MÍDIA — Comunicação Visual & Design</title>
+  <meta name="description" content="Agência de comunicação visual e design fundada em 2012. Branding, comunicação visual, impressão gráfica e soluções digitais para todo o Brasil." />
+  <link rel="icon" type="image/jpeg" href="img/images.jpg" />
+  <link rel="apple-touch-icon" href="img/images.jpg" />
+
+  <!-- Tipografia moderna: Bebas Neue (títulos) + Inter/Helvetica (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ======================= PROGRESS BAR ======================= -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ======================= NAV ======================= -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo">
+      <img src="img/images.jpg" alt="Monk Mídia" class="nav__mark" />
+      <span class="nav__word">MONK<span>MÍDIA</span></span>
+    </a>
+    <nav class="nav__links">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#numeros">Números</a>
+      <a href="#processo">Processo</a>
+      <a href="#contato" class="nav__cta">Fale conosco</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="hero">
+    <canvas class="hero__canvas" id="heroCanvas"></canvas>
+    <div class="hero__glow"></div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Agência de comunicação visual · desde 2012</p>
+      <h1 class="hero__title">
+        <span class="line"><span>IDEIAS QUE</span></span>
+        <span class="line"><span>VIRAM MARCAS</span></span>
+        <span class="line accent"><span>QUE VIRAM RESULTADO.</span></span>
+      </h1>
+      <p class="hero__sub reveal">
+        Branding, comunicação visual, impressão gráfica e soluções digitais.
+        Do planejamento à produção final — com alto padrão visual em todo o Brasil.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#servicos" class="btn btn--primary">O que fazemos</a>
+        <a href="#contato" class="btn btn--ghost">Iniciar um projeto</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Role para explorar</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======================= MARQUEE ======================= -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>BRANDING</span><span>•</span>
+      <span>COMUNICAÇÃO VISUAL</span><span>•</span>
+      <span>IMPRESSÃO GRÁFICA</span><span>•</span>
+      <span>DIGITAL</span><span>•</span>
+      <span>FOTOGRAFIA</span><span>•</span>
+      <span>BRANDING</span><span>•</span>
+      <span>COMUNICAÇÃO VISUAL</span><span>•</span>
+      <span>IMPRESSÃO GRÁFICA</span><span>•</span>
+      <span>DIGITAL</span><span>•</span>
+      <span>FOTOGRAFIA</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- ======================= SOBRE ======================= -->
+  <section class="section sobre" id="sobre">
+    <div class="section__head reveal">
+      <span class="section__index">01</span>
+      <span class="section__label">Quem somos</span>
+    </div>
+    <h2 class="sobre__title reveal">
+      Uma agência que une <em>design</em>, <em>impressão</em> e <em>estratégia</em> em uma entrega só.
+    </h2>
+    <div class="sobre__grid">
+      <div class="sobre__media reveal">
+        <img src="img/studio.jpg" alt="Estúdio de criação da Monk Mídia" loading="lazy" />
+        <div class="sobre__badge">
+          <strong>2012</strong>
+          <span>ano de fundação</span>
+        </div>
+      </div>
+      <div class="sobre__text reveal">
+        <p>
+          A <strong>Monk Mídia</strong> é uma agência de comunicação visual e design fundada em
+          2012, especializada em atender empresas de pequeno, médio e grande porte em todo o Brasil.
+        </p>
+        <p>
+          Desenvolvemos soluções criativas e estratégicas que fortalecem marcas e aumentam sua
+          presença no mercado — unindo design, impressão, comunicação visual e soluções digitais.
+        </p>
+        <div class="sobre__values">
+          <span>Compromisso</span>
+          <span>Transparência</span>
+          <span>Qualidade</span>
+          <span>Criatividade</span>
+          <span>Inovação</span>
+          <span>Relacionamento de longo prazo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SERVIÇOS ======================= -->
+  <section class="section servicos" id="servicos">
+    <div class="section__head reveal">
+      <span class="section__index">02</span>
+      <span class="section__label">O que fazemos</span>
+    </div>
+
+    <div class="servicos__grid">
+      <article class="card reveal" data-num="01">
+        <div class="card__media"><img src="img/branding.jpg" alt="Branding" loading="lazy" /></div>
+        <h3>Branding</h3>
+        <ul>
+          <li>Criação de identidade visual</li>
+          <li>Manual de marca</li>
+          <li>Redesign de marcas</li>
+          <li>Papelaria corporativa</li>
+        </ul>
+      </article>
+
+      <article class="card reveal" data-num="02">
+        <div class="card__media"><img src="img/signage.jpg" alt="Comunicação Visual" loading="lazy" /></div>
+        <h3>Comunicação Visual</h3>
+        <ul>
+          <li>Fachadas &amp; letreiros</li>
+          <li>Adesivação</li>
+          <li>Banners &amp; backdrops</li>
+          <li>Placas &amp; totens</li>
+          <li>Ambientação corporativa</li>
+        </ul>
+      </article>
+
+      <article class="card reveal" data-num="03">
+        <div class="card__media"><img src="img/print.jpg" alt="Impressão Gráfica" loading="lazy" /></div>
+        <h3>Impressão Gráfica</h3>
+        <ul>
+          <li>Cartões de visita</li>
+          <li>Flyers &amp; catálogos</li>
+          <li>Pastas &amp; etiquetas</li>
+          <li>Embalagens</li>
+          <li>Materiais promocionais</li>
+        </ul>
+      </article>
+
+      <article class="card reveal" data-num="04">
+        <div class="card__media"><img src="img/digital.jpg" alt="Digital" loading="lazy" /></div>
+        <h3>Digital</h3>
+        <ul>
+          <li>Websites &amp; Landing Pages</li>
+          <li>Artes para redes sociais</li>
+          <li>Materiais comerciais</li>
+          <li>Apresentações institucionais</li>
+        </ul>
+      </article>
+
+      <article class="card reveal" data-num="05">
+        <div class="card__media"><img src="img/photography.jpg" alt="Fotografia" loading="lazy" /></div>
+        <h3>Fotografia</h3>
+        <ul>
+          <li>Produtos</li>
+          <li>Empresas</li>
+          <li>Eventos</li>
+          <li>Conteúdo institucional</li>
+        </ul>
+      </article>
+
+      <article class="card card--cta reveal" data-num="06">
+        <h3>Seu próximo projeto</h3>
+        <p>Solução completa, do conceito à produção final.</p>
+        <a href="#contato" class="card__link">Vamos conversar →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ======================= PORTFÓLIO / GALERIA ======================= -->
+  <section class="section galeria" id="portfolio">
+    <div class="section__head reveal">
+      <span class="section__index">03</span>
+      <span class="section__label">Portfólio</span>
+    </div>
+    <h2 class="galeria__title reveal">Um pouco do que produzimos.</h2>
+
+    <div class="gallery">
+      <figure class="gallery__item gallery__item--tall reveal">
+        <img src="img/signage.jpg" alt="Comunicação visual" loading="lazy" />
+        <figcaption><span>01</span> Comunicação Visual</figcaption>
+      </figure>
+      <figure class="gallery__item reveal">
+        <img src="img/business-cards.jpg" alt="Papelaria corporativa" loading="lazy" />
+        <figcaption><span>02</span> Papelaria &amp; Branding</figcaption>
+      </figure>
+      <figure class="gallery__item reveal">
+        <img src="img/digital.jpg" alt="Projetos digitais" loading="lazy" />
+        <figcaption><span>03</span> Digital</figcaption>
+      </figure>
+      <figure class="gallery__item gallery__item--wide reveal">
+        <img src="img/design.jpg" alt="Identidade visual" loading="lazy" />
+        <figcaption><span>04</span> Identidade Visual</figcaption>
+      </figure>
+      <figure class="gallery__item gallery__item--tall reveal">
+        <img src="img/photography.jpg" alt="Fotografia" loading="lazy" />
+        <figcaption><span>05</span> Fotografia</figcaption>
+      </figure>
+      <figure class="gallery__item reveal">
+        <img src="img/print.jpg" alt="Impressão gráfica" loading="lazy" />
+        <figcaption><span>06</span> Impressão Gráfica</figcaption>
+      </figure>
+      <figure class="gallery__item reveal">
+        <img src="img/facade.jpg" alt="Ambientação corporativa" loading="lazy" />
+        <figcaption><span>07</span> Ambientação</figcaption>
+      </figure>
+      <figure class="gallery__item gallery__item--wide reveal">
+        <img src="img/event.jpg" alt="Cobertura de eventos" loading="lazy" />
+        <figcaption><span>08</span> Eventos</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ======================= NÚMEROS / INFOGRÁFICO ======================= -->
+  <section class="section numeros" id="numeros">
+    <div class="section__head reveal">
+      <span class="section__index">04</span>
+      <span class="section__label">Nossos números</span>
+    </div>
+
+    <h2 class="numeros__title reveal">Resultado que se conta.</h2>
+    <p class="numeros__note reveal">Números aproximados — ajuste livremente no HTML.</p>
+
+    <div class="stats">
+      <div class="stat reveal">
+        <div class="stat__num" data-target="3200" data-suffix="+">0</div>
+        <div class="stat__label">Atendimentos realizados</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat__num" data-target="480" data-suffix="+">0</div>
+        <div class="stat__label">Clientes atendidos</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat__num" data-target="14" data-suffix=" anos">0</div>
+        <div class="stat__label">De mercado desde 2012</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat__num" data-target="27" data-suffix="">0</div>
+        <div class="stat__label">Estados alcançados</div>
+      </div>
+    </div>
+
+    <!-- INFOGRÁFICO: região atendida -->
+    <div class="regiao">
+      <div class="regiao__info reveal">
+        <h3>Onde atendemos</h3>
+        <p>
+          Da matriz para todo o país. Atendemos indústrias, clínicas, hospitais,
+          cooperativas, empresas de tecnologia, comércio, instituições de ensino
+          e grandes empresas — em <strong>todas as regiões do Brasil</strong>.
+        </p>
+        <ul class="regiao__legend">
+          <li><span class="dot dot--1"></span> Sul <em id="barSul">—</em></li>
+          <li><span class="dot dot--2"></span> Sudeste <em id="barSudeste">—</em></li>
+          <li><span class="dot dot--3"></span> Centro-Oeste <em id="barCentro">—</em></li>
+          <li><span class="dot dot--4"></span> Nordeste <em id="barNordeste">—</em></li>
+          <li><span class="dot dot--5"></span> Norte <em id="barNorte">—</em></li>
+        </ul>
+      </div>
+
+      <div class="regiao__map reveal" id="mapWrap">
+        <!-- Mapa estilizado do Brasil por regiões -->
+        <svg viewBox="0 0 440 460" class="brasil" xmlns="http://www.w3.org/2000/svg" aria-label="Mapa do Brasil por regiões">
+          <!-- Norte -->
+          <path class="reg reg--5" data-region="Norte" d="M70 40 L250 30 L280 70 L250 150 L150 175 L95 150 L55 95 Z"/>
+          <!-- Nordeste -->
+          <path class="reg reg--4" data-region="Nordeste" d="M280 70 L380 90 L400 170 L330 230 L250 200 L250 150 Z"/>
+          <!-- Centro-Oeste -->
+          <path class="reg reg--3" data-region="Centro-Oeste" d="M150 175 L250 150 L250 200 L280 270 L200 300 L150 260 Z"/>
+          <!-- Sudeste -->
+          <path class="reg reg--2" data-region="Sudeste" d="M280 270 L330 230 L360 290 L320 340 L245 330 L200 300 Z"/>
+          <!-- Sul -->
+          <path class="reg reg--1" data-region="Sul" d="M200 300 L245 330 L250 400 L175 420 L150 350 L150 300 Z"/>
+          <!-- Ponto matriz -->
+          <circle class="hq" cx="205" cy="345" r="7"/>
+          <circle class="hq-pulse" cx="205" cy="345" r="7"/>
+        </svg>
+        <span class="regiao__tooltip" id="mapTooltip"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= PROCESSO ======================= -->
+  <section class="section processo" id="processo">
+    <div class="section__head reveal">
+      <span class="section__index">05</span>
+      <span class="section__label">Como trabalhamos</span>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal">
+        <span class="step__num">1</span>
+        <h4>Entendemos o objetivo</h4>
+        <p>Mergulhamos no negócio do cliente para compreender a meta real.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step__num">2</span>
+        <h4>Desenvolvemos o conceito</h4>
+        <p>Definimos a direção criativa e estratégica do projeto.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step__num">3</span>
+        <h4>Criamos o projeto</h4>
+        <p>Design e execução com atenção total aos detalhes.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step__num">4</span>
+        <h4>Ajustamos o feedback</h4>
+        <p>Refinamos junto ao cliente até chegar ao ponto ideal.</p>
+      </div>
+      <div class="step reveal">
+        <span class="step__num">5</span>
+        <h4>Produzimos e entregamos</h4>
+        <p>Do arquivo à produção final, com cumprimento de prazos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CLIENTES ======================= -->
+  <section class="section clientes" id="clientes">
+    <div class="section__head reveal">
+      <span class="section__index">06</span>
+      <span class="section__label">Perfil dos clientes</span>
+    </div>
+    <div class="chips reveal">
+      <span>Indústrias</span>
+      <span>Clínicas</span>
+      <span>Hospitais</span>
+      <span>Cooperativas</span>
+      <span>Empresas de tecnologia</span>
+      <span>Comércio</span>
+      <span>Prestadores de serviço</span>
+      <span>Instituições de ensino</span>
+      <span>Grandes empresas</span>
+    </div>
+  </section>
+
+  <!-- ======================= CONTATO / CTA ======================= -->
+  <section class="section contato" id="contato">
+    <div class="contato__box reveal">
+      <p class="contato__eyebrow">Vamos começar</p>
+      <h2 class="contato__title">Transforme sua ideia em<br/>uma marca de alto padrão.</h2>
+      <p class="contato__sub">
+        Empresas que buscam entrega com organização, visão estratégica e atendimento consultivo.
+      </p>
+      <a href="mailto:contato@monkmidia.com.br" class="btn btn--primary btn--lg">
+        contato@monkmidia.com.br
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="footer">
+    <div class="footer__logo">
+      <img src="img/images.jpg" alt="Monk Mídia" />
+      <span>MONK<span>MÍDIA</span></span>
+    </div>
+    <p>Branding · Comunicação Visual · Impressão · Digital · Fotografia</p>
+    <p class="footer__copy">© <span id="year"></span> Monk Mídia. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
